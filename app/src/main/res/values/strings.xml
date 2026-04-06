@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Assignment3Mobile</string>
+
+    <!-- TITLE -->
+    <string name="app_title">REGISTER</string>
+    <string name="profile_title">PROFILE</string>
+
+    <!-- INPUT -->
+    <string name="hint_nama">Nama Lengkap</string>
+    <string name="hint_nim">NIM</string>
+    <string name="hint_hobi">Hobi lainnya...</string>
+
+    <!-- LABEL -->
+    <string name="hobi_label">Hobi (maks 2)</string>
+    <string name="register">Register</string>
+
+    <!-- HOBI -->
+    <string name="h1">Bersepeda</string>
+    <string name="h2">Lari</string>
+    <string name="h3">Membaca</string>
+    <string name="h4">Berkebun</string>
+    <string name="h5">Memasak</string>
+    <string name="h6">Menggambar</string>
+
+    <!-- GENDER -->
+    <string name="female">Perempuan</string>
+    <string name="male">Laki-laki</string>
+</resources>

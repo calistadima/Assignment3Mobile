@@ -1,0 +1,108 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg_barbie"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="REGISTER"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:background="@drawable/rounded_box"
+            android:elevation="8dp"
+            android:padding="20dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- NAMA -->
+            <EditText
+                android:id="@+id/etNama"
+                android:hint="Nama Lengkap"
+                android:textColor="@color/text_dark"
+                android:textColorHint="#A65A5A5A"
+                android:backgroundTint="@color/peach"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- NIM -->
+            <EditText
+                android:id="@+id/etNim"
+                android:hint="NIM"
+                android:textColor="@color/text_dark"
+                android:textColorHint="#A65A5A5A"
+                android:inputType="text"
+                android:backgroundTint="@color/peach"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- SPINNER -->
+            <Spinner
+                android:id="@+id/spinnerProdi"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- RADIO -->
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton android:text="Perempuan" android:textColor="@color/text_dark"/>
+                <RadioButton android:text="Laki-laki" android:textColor="@color/text_dark"/>
+            </RadioGroup>
+
+            <!-- HOBI -->
+            <TextView
+                android:text="Hobi (maks 2)"
+                android:textColor="@color/text_dark"
+                android:layout_marginTop="12dp"
+                android:layout_gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <GridLayout
+                android:columnCount="3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <CheckBox android:id="@+id/h1" android:text="Bersepeda" android:textColor="@color/text_dark"/>
+                <CheckBox android:id="@+id/h2" android:text="Lari" android:textColor="@color/text_dark"/>
+                <CheckBox android:id="@+id/h3" android:text="Membaca" android:textColor="@color/text_dark"/>
+                <CheckBox android:id="@+id/h4" android:text="Berkebun" android:textColor="@color/text_dark"/>
+                <CheckBox android:id="@+id/h5" android:text="Memasak" android:textColor="@color/text_dark"/>
+                <CheckBox android:id="@+id/h6" android:text="Menggambar" android:textColor="@color/text_dark"/>
+
+            </GridLayout>
+
+            <!-- BUTTON -->
+            <Button
+                android:id="@+id/btnSubmit"
+                android:text="Register"
+                android:backgroundTint="@color/mint"
+                android:textColor="@color/text_dark"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
